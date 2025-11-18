@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Memory Mixer",
+  "description": "Upload a group photo and a photo of a person, and this app will use AI to seamlessly mix them together into a single, new memory.",
+  "requestFramePermissions": []
+}
